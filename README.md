@@ -12,8 +12,8 @@ A compact retrieval-augmented generation example that answers questions about a 
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/rag-document-qa.git
-cd rag-document-qa
+git clone https://github.com/Nandhu0107/RAG-document-qa.git
+cd RAG-document-qa
 python -m venv .venv
 ```
 
